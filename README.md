@@ -19,9 +19,8 @@ Desarrollar un sistema que permita registrar, consultar, actualizar y eliminar i
 - GitHub
 
 ## Integrantes
-- Integrante 1: Responsable del proyecto.
-- Integrante 2: Desarrollo del sistema.
-- Integrante 3: Pruebas y documentación.
-
+- César: Administración de GitHub y desarrollo del código.
+- Styven: Investigación de Git Flow, GitHub Flow y Trunk-Based.
+- Lenin: Investigación de CI/CD, Open Source y seguridad.
 ## Estado del proyecto
 En desarrollo.
