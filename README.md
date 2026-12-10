@@ -24,3 +24,9 @@ Desarrollar un sistema que permita registrar, consultar, actualizar y eliminar i
 - Lenin: Investigación de CI/CD, Open Source y seguridad.
 ## Estado del proyecto
 En desarrollo.
+
+## Alcance del proyecto
+El sistema permitirá administrar la información académica de los estudiantes mediante operaciones de registro, consulta, actualización y eliminación.
+
+## Responsable del desarrollo
+César: administración del repositorio y desarrollo del sistema.
